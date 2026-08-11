@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Cá Nhân</title>
+    <style>
+        /* Cấu hình chung */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        /* Khung Profile chính */
+        .profile-card {
+            background: #fff;
+            width: 100%;
+            max-width: 450px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        /* Phần Header màu nền phía sau ảnh */
+        .profile-header {
+            background: linear-gradient(135deg, #007aff, #00c6ff);
+            height: 130px;
+        }
+        /* Ảnh đại diện */
+        .avatar-container {
+            margin-top: -65px;
+        }
+        .avatar {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 5px solid #fff;
+            object-fit: cover;
+            background-color: #eee;
+        }
+        /* Nội dung thông tin */
+        .profile-body {
+            padding: 25px;
+        }
+        .name {
+            font-size: 24px;
+            font-weight: bold;
+            color: #222;
+            margin-bottom: 5px;
+        }
+        .job-title {
+            font-size: 16px;
+            color: #007aff;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+        .bio {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 25px;
+        }
+        /* Khối thông tin liên hệ */
+        .info-list {
+            text-align: left;
+            margin-bottom: 25px;
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        .info-item {
+            font-size: 14px;
+            margin-bottom: 10px;
+            color: #444;
+        }
+        .info-item:last-child {
+            margin-bottom: 0;
+        }
+        .info-item strong {
+            color: #222;
+            display: inline-block;
+            width: 90px;
+        }
+        /* Nút bấm liên hệ / Mạng xã hội */
+        .btn-contact {
+            display: block;
+            background: #007aff;
+            color: #fff;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .btn-contact:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <!-- Ảnh bìa nhỏ phía trên -->
+        <div class="profile-header"></div>
+        
+        <!-- Ảnh đại diện -->
+        <div class="avatar-container">
+            <!-- Thay đường dẫn ảnh của bạn vào thuộc tính src dưới đây -->
+            <img class="avatar" src="https://placeholder.com" alt="Ảnh đại diện">
+        </div>
+        
+        <!-- Nội dung thông tin cá nhân -->
+        <div class="profile-body">
+            <div class="name">Nguyễn Văn A</div>
+            <div class="job-title">Full-Stack Developer</div>
+            <div class="bio">Đam mê công nghệ, thích sáng tạo các sản phẩm web hữu ích và luôn tìm kiếm những thử thách mới để phát triển bản thân.</div>
+            
+            <!-- Danh sách thông tin chi tiết -->
+            <div class="info-list">
+                <div class="info-item"><strong>Ngày sinh:</strong> 01/01/2000</div>
+                <div class="info-item"><strong>Điện thoại:</strong> 090 123 4567</div>
+                <div class="info-item"><strong>Email:</strong> vana@email.com</div>
+                <div class="info-item"><strong>Địa chỉ:</strong> TP. Hồ Chí Minh, Việt Nam</div>
+            </div>
+            
+            <!-- Nút hành động -->
+            <a href="mailto:vana@email.com" class="btn-contact">Liên Hệ Với Tôi</a>
+        </div>
+    </div>
+
+</body>
+</html>
